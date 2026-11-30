@@ -1,11 +1,8 @@
-import Button from "./components/Button";
+import { Card } from "./components/Card";
+import "./index.css";
 
 export function App() {
-    return (
-        <div>
-            <Button />
-        </div>
-    );
+    return <Card />;
 }
 
 export default App;

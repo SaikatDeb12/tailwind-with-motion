@@ -1,4 +1,3 @@
-import "../index.css";
 import { motion } from "motion/react";
 
 export function Button() {
